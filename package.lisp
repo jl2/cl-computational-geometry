@@ -25,13 +25,13 @@
 
   (:export
    #:main
-   
+
    #:convex-hull
 
    #:show-convex-hull
-   
+
    #:vec2<
-   
+
    #:pairing-heap
    #:clear-heap
    #:empty-p
@@ -42,6 +42,5 @@
    #:heap-size
    #:decrease-key
    #:meld
-   
-   ))
 
+   ))

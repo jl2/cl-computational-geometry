@@ -20,7 +20,7 @@
 ;;;; SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ;; Expanded by Jeremiah LaRocco <jeremiah_larocco@fastmail.com>, 2026
-;; 
+;;
 
 (in-package :computational-geometry)
 
@@ -90,7 +90,7 @@
       (error "Cannot decrease key: new key greater than current key.")
       (setf (node-key node) key))
   (unless (eq node (slot-value heap 'root))
-    (setf (slot-value heap 'root) 
+    (setf (slot-value heap 'root)
           (link (slot-value heap 'root)
                 (cut-parent node))))
   node)
@@ -157,7 +157,7 @@ empty after this operation but may be used further."
   (let ((root (node-lchild parent)))
     (when root
       (loop
-        :for child = (shiftf (node-sibling root) nil) 
+        :for child = (shiftf (node-sibling root) nil)
           :then (prog1 (shiftf (node-sibling child) nil)
                   (setf root (link root child)))
         :while child

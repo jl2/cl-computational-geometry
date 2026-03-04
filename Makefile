@@ -2,9 +2,9 @@
 
 computational-geometry: *.lisp *.asd Makefile
 	buildapp --output computational-geometry \
-             --load ~/quicklisp/setup.lisp \
-             --eval '(ql:quickload :computational-geometry)' \
-             --entry 'computational-geometry:main'
+			 --load ~/quicklisp/setup.lisp \
+			 --eval '(ql:quickload :computational-geometry)' \
+			 --entry 'computational-geometry:main'
 
 test: t/*.lisp *.lisp *.asd Makefile
 	sbcl --eval "(ql:quickload :computational-geometry.test)" \

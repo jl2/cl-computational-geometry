@@ -23,4 +23,3 @@
    :computational-geometry))
 
 (in-package :computational-geometry.test)
-

@@ -69,12 +69,3 @@
        (concatenate 'list left right)))))
 
 ;;(cg:show-convex-hull :name "images/hull-3" :point-count 23)
-
-
-
-
-
-
-
-
-

@@ -28,7 +28,7 @@
   :depends-on
   (:computational-geometry
    :fiveam)
-  
+
   :components
   ((:module "t"
     :components
