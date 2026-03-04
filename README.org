@@ -1,0 +1,13 @@
+* computational-geometry
+
+** About
+Common Lisp implementation of some computational geometry algorithms and data structures.
+
+** License
+ISC
+
+Copyright (c) 2026 Jeremiah LaRocco <jeremiah_larocco@fastmail.com>
+
+
+* Plan
+** TODO Fill in a TODO list.
